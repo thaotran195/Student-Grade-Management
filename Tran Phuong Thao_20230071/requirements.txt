@@ -1,0 +1,2 @@
+# Standard library only (tkinter, sqlite3, hashlib, csv, datetime, os, re)
+# Python >= 3.8 is required.
